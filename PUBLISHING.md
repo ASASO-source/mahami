@@ -58,7 +58,7 @@
    نظيف، ولا مفاتيح/توقيع/مزامنة شخصية في التاريخ أبداً (إن تسرب سرّ:
    دوّره فوراً، حذف الـ commit لا يكفي).
 2. فعّل: Issues، وPrivate vulnerability reporting، وحماية الفرع الرئيسي.
-3. أضف وصفاً ومواضيع (Topics): `android`, `tasks`, `arabic`, `pomodoro`,
+3. أضف وصفاً ومواضيع (Topics): `android`, `tasks`, `customizable`, `pomodoro`,
    `offline-first`، ورابط سياسة الخصوصية (PRIVACY.md عبر GitHub Pages).
 4. الإصدارات: وسم يطابق versionName (مثلاً `v0.6.13`) وإرفاق APK
    موقّع بمفتاح إصدار محفوظ بأمان خارج المستودع + بصمته (SHA-256) في
