@@ -14,6 +14,15 @@
 
 ---
 
+## Screenshots — لقطات الشاشة
+
+| Tasks — المهام | Focus — التركيز | Assistant — المساعد | Stats — الإحصائيات |
+|---|---|---|---|
+| ![Tasks](fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg) | ![Focus](fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg) | ![Assistant](fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg) | ![Stats](fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg) |
+| ![المهام](fastlane/metadata/android/ar/images/phoneScreenshots/1.jpg) | ![التركيز](fastlane/metadata/android/ar/images/phoneScreenshots/2.jpg) | ![المساعد](fastlane/metadata/android/ar/images/phoneScreenshots/3.jpg) | ![الإحصائيات](fastlane/metadata/android/ar/images/phoneScreenshots/4.jpg) |
+
+---
+
 ## English
 
 ### Features
