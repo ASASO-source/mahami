@@ -1,4 +1,10 @@
-# جدول أصول «مهامي» 6.7-beta — موارد حقيقية حرة موثقة
+# Asset licenses — تراخيص الأصول
+
+## English summary
+
+Every bundled background, sound, and tone is a real, freely licensed resource (CC0 1.0 or public domain), verified individually on Wikimedia Commons / Internet Archive. The table below lists each file with its source page, license, original and compressed size, and the edits applied (cropping, loudness normalization, EXIF removal).
+
+---
 
 تاريخ الفحص والتحميل: 2026-12-18. كل ملف فُحصت صفحة ترخيصه فرديًا على Wikimedia Commons عبر browser.open (لا اعتماد على سمعة الموقع). التراخيص: CC0 1.0 أو إهداء/إطلاق إلى الملك العام بلا شروط (معادل عمليًا لـCC0، بلا نسبة إلزامية). النسبة اختيارية تقديريًا.
 

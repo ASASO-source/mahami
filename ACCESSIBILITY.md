@@ -1,4 +1,10 @@
-# تدقيق إمكانية الوصول (Accessibility Audit) — 6.13-beta
+# Accessibility Audit — تدقيق إمكانية الوصول
+
+## English summary
+
+Static code audit (2026-12-18), not a device/TalkBack test. Goals: content descriptions, focus order, touch targets of at least 48dp, and WCAG AA contrast (normal text at least 4.5:1). Findings already in good shape: about 80 `setContentDescription` calls across screens, 48dp minimum touch targets for primary controls, default palettes measured above AA, and automatic RTL/LTR across the six built-in languages. The detailed audit below is in Arabic.
+
+---
 
 تدقيق كودي ثابت (static) بتاريخ 2026-12-18، لا اختبار جهاز/TalkBack
 فعلي. الهدف: أوصاف محتوى، ترتيب تركيز، أهداف لمس ≥48dp، وتباين

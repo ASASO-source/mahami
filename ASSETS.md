@@ -1,4 +1,10 @@
-# الأصول ومصادرها وتراخيصها (Assets & licensing)
+# Assets & Licensing — الأصول وتراخيصها
+
+## English summary
+
+Every visual and audio asset in Mahami is documented here with its source, license, and size. External assets use individually verified free licenses (CC0/public domain); the bundled font carries its own license. Backgrounds and focus sounds are real photographs and field recordings, not generated media. The detailed tables below are in Arabic, with source links for every asset.
+
+---
 
 كل أصل بصري أو صوتي في «مهامي» موثّق هنا: مصدره وترخيصه وحجمه.
 القاعدة العامة: كل أصل خارجي بترخيص حر موثق فردياً (CC0/ملك عام)

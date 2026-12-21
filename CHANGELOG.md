@@ -1,4 +1,10 @@
-# سجل التغييرات (Changelog)
+# Changelog — سجل التغييرات
+
+## English summary
+
+Mahami follows Semantic Versioning roughly, in a format inspired by Keep a Changelog. The latest release is **0.6.93** (versionCode 102): a full audit of interface texts, translating the last remaining strings into all six built-in languages. Earlier releases added the strict "Today" counters, default models for the Groq/OpenRouter templates, a privacy policy, store listing materials, and first-run documentation. The full release-by-release history below is in Arabic.
+
+---
 
 يتبع هذا المشروع [Semantic Versioning](https://semver.org) تقريباً،
 والصيغة مستوحاة من [Keep a Changelog](https://keepachangelog.com).

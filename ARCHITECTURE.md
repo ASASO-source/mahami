@@ -1,4 +1,10 @@
-# خريطة كود «مهامي»
+# Architecture — خريطة كود «مهامي»
+
+## English summary
+
+A developer map of the codebase: every file, its role, and its main functions with line numbers. Mahami is native Android in Java, with no AndroidX and no Gradle; it builds by hand via `build.sh` (aapt2 + javac + d8 + zipalign + apksigner) and pure logic lives in testable `*Logic.java` files. The detailed map below is in Arabic.
+
+---
 
 دليل المبرمج: كل ملف ووظيفته ودواله الرئيسة بأرقام أسطرها.
 يُولّد آلياً؛ حدّثه عند إضافة ملفات أو دوال كبيرة.

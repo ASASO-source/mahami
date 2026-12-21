@@ -1,4 +1,16 @@
-# سياسة الأمان (Security Policy)
+# Security Policy — سياسة الأمان
+
+## English
+
+Only the latest published release is supported. Please update before reporting.
+
+- Do not publish details of an unfixed vulnerability.
+- Use GitHub **Private vulnerability reporting** if enabled, or open a brief public issue without exploit details and ask for a private channel.
+- Include the version, reproduction steps, expected impact, and any safe proof of concept.
+
+Security model in brief: API keys are encrypted on-device (Android Keystore) and are never synced or exported. Optional sync uses a file in the user's own Google Drive, so treat that file as sensitive. The PIN/biometric lock protects the app UI, not the database itself. The optional accessibility service (app blocking) is enabled manually and does not read screen content. There are no developer servers and no analytics.
+
+---
 
 ## الإصدارات المدعومة
 
