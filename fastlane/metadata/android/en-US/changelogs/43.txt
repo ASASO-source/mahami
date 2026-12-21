@@ -1,0 +1,1 @@
+Attachment viewer with thumbnails and zoom, a clean sound mixer with no fixed channels, and an organized first-run permissions list.

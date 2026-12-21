@@ -1,0 +1,1 @@
+Fix AI language creation with automatic chunked translation, generated clock scenes, and real provider-generated backgrounds.

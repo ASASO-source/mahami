@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان 6.7-beta مطابقة للوحة الافتراضية (داكن عميق/نهاري نظيف) في BackgroundLogic. الوضع الليلي هو الافتراضي؛ التبديل من داخل التطبيق ويُحفظ في الإعدادات.
+         الحواف: المحتوى edge-to-edge صراحة وطبقة BaseActivity تضيف
+         حشوة آمنة كاملة. شريط الحالة شفاف فوق الترويسة، ومنطقة
+         شريط تنقل النظام أسفل الشاشة يلوّنها BaseActivity فعلياً
+         بلون سطح القائمة السفلية حيث توجد (0.6.21) لأن لون نافذة
+         النظام وحده يُتجاهل مع edge-to-edge على أندرويد 15+،
+         وبقية الشاشات تمتد خلفيتها حتى الحافة بلا شريط منفصل. -->
+    <style name="AppThemeDark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0A101D</item>
+        <item name="android:colorBackground">#0A101D</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#2DD4BF</item>
+        <item name="android:textColorPrimary">#F4F7FC</item>
+        <item name="android:textColorSecondary">#AEBDD1</item>
+    </style>
+
+    <style name="AppThemeLight" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F5F7FA</item>
+        <item name="android:colorBackground">#F5F7FA</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#0F766E</item>
+        <item name="android:textColorPrimary">#101828</item>
+        <item name="android:textColorSecondary">#52607A</item>
+    </style>
+
+    <!-- ثيما حوار عائم حقيقي: كان الحوار يُبنى بثيم النشاط غير
+         العائم فأصبح كامل الشاشة بلا حواف وتداخل مع أزرار نظام
+         سامسونج. العائم يجعل النظام يضعه داخل المنطقة الآمنة،
+         وخلفية سطح التطبيق وألوانه بدل مظهر النظام الافتراضي. -->
+    <style name="AppDialogThemeDark" parent="@android:style/Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">#141E2E</item>
+        <item name="android:colorBackground">#141E2E</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#2DD4BF</item>
+        <item name="android:textColorPrimary">#F4F7FC</item>
+        <item name="android:textColorSecondary">#AEBDD1</item>
+    </style>
+
+    <style name="AppDialogThemeLight" parent="@android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorBackground">@android:color/white</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#0F766E</item>
+        <item name="android:textColorPrimary">#101828</item>
+        <item name="android:textColorSecondary">#52607A</item>
+    </style>
+    <!-- حركات نوافذ الحوارات 0.6.20: نمط × سرعة من إعدادات
+         الانتقالات. يختار BaseActivity.dialogTheme() الثيم
+         المناسب لحظياً فيصل كل حوار يستخدمه، مباشراً أو عبر
+         showSafeDialog. المكعب هنا تلاشي نافذة فقط لأن حركة
+         نافذة Android لا تدعم الدوران ثلاثي الأبعاد؛ القلب
+         الحقيقي يضاف على محتوى الحوار في المسار المركزي.
+         «بلا حركة»/تقليل حركة النظام: ثيم None الفوري. -->
+    <style name="DialogAnimSlideFast">
+        <item name="android:windowEnterAnimation">@anim/dialog_slide_enter_fast</item>
+        <item name="android:windowExitAnimation">@anim/dialog_slide_exit_fast</item>
+    </style>
+    <style name="DialogAnimSlideMedium">
+        <item name="android:windowEnterAnimation">@anim/dialog_slide_enter_medium</item>
+        <item name="android:windowExitAnimation">@anim/dialog_slide_exit_medium</item>
+    </style>
+    <style name="DialogAnimSlideSlow">
+        <item name="android:windowEnterAnimation">@anim/dialog_slide_enter_slow</item>
+        <item name="android:windowExitAnimation">@anim/dialog_slide_exit_slow</item>
+    </style>
+    <style name="DialogAnimFadeFast">
+        <item name="android:windowEnterAnimation">@anim/dialog_fade_enter_fast</item>
+        <item name="android:windowExitAnimation">@anim/dialog_fade_exit_fast</item>
+    </style>
+    <style name="DialogAnimFadeMedium">
+        <item name="android:windowEnterAnimation">@anim/dialog_fade_enter_medium</item>
+        <item name="android:windowExitAnimation">@anim/dialog_fade_exit_medium</item>
+    </style>
+    <style name="DialogAnimFadeSlow">
+        <item name="android:windowEnterAnimation">@anim/dialog_fade_enter_slow</item>
+        <item name="android:windowExitAnimation">@anim/dialog_fade_exit_slow</item>
+    </style>
+    <style name="DialogAnimScaleFast">
+        <item name="android:windowEnterAnimation">@anim/dialog_scale_enter_fast</item>
+        <item name="android:windowExitAnimation">@anim/dialog_scale_exit_fast</item>
+    </style>
+    <style name="DialogAnimScaleMedium">
+        <item name="android:windowEnterAnimation">@anim/dialog_scale_enter_medium</item>
+        <item name="android:windowExitAnimation">@anim/dialog_scale_exit_medium</item>
+    </style>
+    <style name="DialogAnimScaleSlow">
+        <item name="android:windowEnterAnimation">@anim/dialog_scale_enter_slow</item>
+        <item name="android:windowExitAnimation">@anim/dialog_scale_exit_slow</item>
+    </style>
+    <style name="DialogAnimSlideFadeFast">
+        <item name="android:windowEnterAnimation">@anim/dialog_slidefade_enter_fast</item>
+        <item name="android:windowExitAnimation">@anim/dialog_slidefade_exit_fast</item>
+    </style>
+    <style name="DialogAnimSlideFadeMedium">
+        <item name="android:windowEnterAnimation">@anim/dialog_slidefade_enter_medium</item>
+        <item name="android:windowExitAnimation">@anim/dialog_slidefade_exit_medium</item>
+    </style>
+    <style name="DialogAnimSlideFadeSlow">
+        <item name="android:windowEnterAnimation">@anim/dialog_slidefade_enter_slow</item>
+        <item name="android:windowExitAnimation">@anim/dialog_slidefade_exit_slow</item>
+    </style>
+    <style name="DialogAnimCubeFast">
+        <item name="android:windowEnterAnimation">@anim/dialog_fade_enter_fast</item>
+        <item name="android:windowExitAnimation">@anim/dialog_fade_exit_fast</item>
+    </style>
+    <style name="DialogAnimCubeMedium">
+        <item name="android:windowEnterAnimation">@anim/dialog_fade_enter_medium</item>
+        <item name="android:windowExitAnimation">@anim/dialog_fade_exit_medium</item>
+    </style>
+    <style name="DialogAnimCubeSlow">
+        <item name="android:windowEnterAnimation">@anim/dialog_fade_enter_slow</item>
+        <item name="android:windowExitAnimation">@anim/dialog_fade_exit_slow</item>
+    </style>
+    <style name="DialogAnimNone">
+        <item name="android:windowEnterAnimation">@anim/dialog_none_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_none_exit</item>
+    </style>
+    <style name="AppDialogThemeDarkSlideFast" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFast</item>
+    </style>
+    <style name="AppDialogThemeDarkSlideMedium" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideMedium</item>
+    </style>
+    <style name="AppDialogThemeDarkSlideSlow" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideSlow</item>
+    </style>
+    <style name="AppDialogThemeDarkFadeFast" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimFadeFast</item>
+    </style>
+    <style name="AppDialogThemeDarkFadeMedium" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimFadeMedium</item>
+    </style>
+    <style name="AppDialogThemeDarkFadeSlow" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimFadeSlow</item>
+    </style>
+    <style name="AppDialogThemeDarkScaleFast" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimScaleFast</item>
+    </style>
+    <style name="AppDialogThemeDarkScaleMedium" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimScaleMedium</item>
+    </style>
+    <style name="AppDialogThemeDarkScaleSlow" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimScaleSlow</item>
+    </style>
+    <style name="AppDialogThemeDarkSlideFadeFast" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFadeFast</item>
+    </style>
+    <style name="AppDialogThemeDarkSlideFadeMedium" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFadeMedium</item>
+    </style>
+    <style name="AppDialogThemeDarkSlideFadeSlow" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFadeSlow</item>
+    </style>
+    <style name="AppDialogThemeDarkCubeFast" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimCubeFast</item>
+    </style>
+    <style name="AppDialogThemeDarkCubeMedium" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimCubeMedium</item>
+    </style>
+    <style name="AppDialogThemeDarkCubeSlow" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimCubeSlow</item>
+    </style>
+    <style name="AppDialogThemeDarkNone" parent="@style/AppDialogThemeDark">
+        <item name="android:windowAnimationStyle">@style/DialogAnimNone</item>
+    </style>
+    <style name="AppDialogThemeLightSlideFast" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFast</item>
+    </style>
+    <style name="AppDialogThemeLightSlideMedium" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideMedium</item>
+    </style>
+    <style name="AppDialogThemeLightSlideSlow" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideSlow</item>
+    </style>
+    <style name="AppDialogThemeLightFadeFast" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimFadeFast</item>
+    </style>
+    <style name="AppDialogThemeLightFadeMedium" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimFadeMedium</item>
+    </style>
+    <style name="AppDialogThemeLightFadeSlow" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimFadeSlow</item>
+    </style>
+    <style name="AppDialogThemeLightScaleFast" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimScaleFast</item>
+    </style>
+    <style name="AppDialogThemeLightScaleMedium" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimScaleMedium</item>
+    </style>
+    <style name="AppDialogThemeLightScaleSlow" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimScaleSlow</item>
+    </style>
+    <style name="AppDialogThemeLightSlideFadeFast" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFadeFast</item>
+    </style>
+    <style name="AppDialogThemeLightSlideFadeMedium" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFadeMedium</item>
+    </style>
+    <style name="AppDialogThemeLightSlideFadeSlow" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimSlideFadeSlow</item>
+    </style>
+    <style name="AppDialogThemeLightCubeFast" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimCubeFast</item>
+    </style>
+    <style name="AppDialogThemeLightCubeMedium" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimCubeMedium</item>
+    </style>
+    <style name="AppDialogThemeLightCubeSlow" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimCubeSlow</item>
+    </style>
+    <style name="AppDialogThemeLightNone" parent="@style/AppDialogThemeLight">
+        <item name="android:windowAnimationStyle">@style/DialogAnimNone</item>
+    </style>
+</resources>

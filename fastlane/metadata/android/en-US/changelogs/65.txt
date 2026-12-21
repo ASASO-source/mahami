@@ -1,0 +1,1 @@
+All-screen and split-screen compatibility.

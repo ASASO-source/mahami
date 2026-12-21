@@ -1,0 +1,1 @@
+Assistant reply visibility fix: chat always merges even when task merging is paused, a read-only "Refresh chat now" button, last-read/message-count diagnostics, and stale-file guidance. Stop button while waiting or streaming, with reply-request cancellation.

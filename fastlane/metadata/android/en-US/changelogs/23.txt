@@ -1,0 +1,1 @@
+0.6.14: slider titles translated with values and units in every language, language changes apply instantly to all screens without the theme button while keeping scroll position, and automatic text spacing stops long words splitting or clipping.

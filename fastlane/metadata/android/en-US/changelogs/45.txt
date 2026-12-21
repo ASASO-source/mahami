@@ -1,0 +1,2 @@
+اختصار شامل بعلامة ! صغيرة في التطبيق كله، والخلاط يظهر الأصوات المختارة فقط، والسهم الأخضر بعد التسجيل يرسل النص للذكاء فوراً مع ملخص نُفّذ/رُفض وتراجع سريع.
+App-wide compact ! explanations, mixer shows only selected sounds, voice arrow sends transcribed text to AI immediately with executed/rejected summary and quick undo.

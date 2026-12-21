@@ -1,0 +1,1 @@
+0.6.19: the clock preview in Customize clock manually is now completely fixed in position and size at the top of the page; it does not change when switching shape, phase, colors, or geometry, or when the keyboard appears, all 13 shapes fit complete inside its frame with no clipping, and the preview phase chips are three equal chips, always fully visible with no edge clipping.

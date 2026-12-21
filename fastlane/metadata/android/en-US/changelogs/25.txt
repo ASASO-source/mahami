@@ -1,0 +1,1 @@
+0.6.16: fix instant unsupported speech-language errors with silent automatic fallbacks, supported-language lookup and online retry when an offline pack is missing; independent manual speech language, timer/waveform on real readiness, clearer stop button.

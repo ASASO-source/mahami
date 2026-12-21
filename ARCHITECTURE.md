@@ -1,0 +1,302 @@
+# خريطة كود «مهامي»
+
+دليل المبرمج: كل ملف ووظيفته ودواله الرئيسة بأرقام أسطرها.
+يُولّد آلياً؛ حدّثه عند إضافة ملفات أو دوال كبيرة.
+
+## الشاشات
+
+- `AppBlockActivity.java` (991 سطراً) — 
+  - الدوال: tf:51، onCreate:112، onSaveInstanceState:133، onResume:140، onPause:149، guardEdit:155، showEditLockedMessage:161، syncStrictToggleChecked:176، refreshLockState:187، onConfigurationChanged:214، buildUi:219، oneLine:654، compactSection:661، updateServiceStatus:669، loadLaunchableApps:696، queryPackages:752، pruneSavedSelection:772، rebuildAppList:783، buildAppCell:838، updateCellAppearance:899، toggleApp:914، loadIcon:932، updateCounterAndScope:941، quickSelectKind:962
+- `AssistantActivity.java` (4151 سطراً) — شاشة «المساعد الذكي»: محادثة داخلية بمزوّدي API فقط. أُلغي مزوّد «مساعدي» عبر ملف مزامنة Drive
+  - الدوال: aiSettingsIntent:60، dispatchTouchEvent:128، dispatchToBase:140، isSwipeNavBlocked:145، onBackPressed:150، onConfigurationChanged:157، onCreate:210، openAiSettingsIfRequested:262، onSaveInstanceState:284، canRecreateForLanguage:295، onNewIntent:300، handlePrefillIntent:312، onActivityResult:329، onResume:337، onPause:359، onDestroy:365، isBuiltInProvider:388، isSelectableProvider:396، resolveSelectableProvider:407، fallbackProvider:420، rememberProvider:425، providerDisplayName:444، keyStoreNameFor:453، chatProvider:458
+- `BaseActivity.java` (4032 سطراً) — 
+  - الدوال: attachBaseContext:200، refreshLanguage:216، currentLanguageSignature:247، isLanguageStale:256، isLanguageRecreatePending:261، canRecreateForLanguage:269، recreateForLanguageIfStale:277، applyLanguageChange:299، refreshLanguageSurfaces:311، t:350، rtl:358، layoutDir:362، textDir:366، betaBadge:371، appFont:389، haptic:407، onResume:418، onPause:477، onDestroy:493، onStart:502، onSaveInstanceState:517، collectScrollViews:537، scheduleScrollRestore:558، restoreScrollPositions:577
+- `BlockActivity.java` (271 سطراً) — شاشة الحظر الكاملة: تظهر فوق التطبيق المحظور أثناء مرحلة تركيز جارية. هادئة ومختصرة — تذكّر
+  - الدوال: tf:26، onCreate:65، onSaveInstanceState:74، onNewIntent:80، onResume:87، onPause:94، onBackPressed:100، buildUi:105، oneLine:200، applyBlockedExtras:206، refresh:214، formatRemaining:224، backToFocus:235، confirmEndSession:244
+- `CalendarActivity.java` (561 سطراً) — تقويم شهري عربي (الأسبوع يبدأ السبت): نقطة/عدد المهام المفتوحة لكل يوم، المتأخرات بلون مختلف،
+  - الدوال: tf:28، onCreate:60، onSaveInstanceState:86، onResume:96، zeroTime:101، todayString:108، buildUi:113، oneLine:284، headerChip:290، navButton:311، render:328، buildDayCell:381، renderDeviceEvents:430، onRequestPermissionsResult:474، renderDayTasks:480، priorityColor:556
+- `ClockCustomizeActivity.java` (729 سطراً) — صفحة «تخصيص الساعة يدوياً» المستقلة (6.10-beta، وإصلاح ظهور الخيارات 6.11-beta): كانت لوحة قابلة
+  - الدوال: syncGeneratedIntoManual:97، syncManualEditsIntoGenerated:118، rebuildWithAiSection:144، onCreate:166، onSaveInstanceState:177، onResume:183، onConfigurationChanged:192، onImeVisibilityChanged:203، buildUi:212، installOptionsGuard:331، ensureOptionsVisible:363، buildPhaseRow:383، stylePhaseChips:447، fixedFrameDp:469، applyFixedFrameIfWindowChanged:480، refreshPreview:501، buildOptionsPanel:529، rebuildOptionsPanel:538، requestExportTemplates:548، requestImportTemplates:563، onActivityResult:576، writeClockExport:593، readClockImport:611، applyClockImport:663
+- `ExternalSyncRedirectActivity.java` (99 سطراً) — مستقبِل إعادة توجيه OAuth (6.12-beta): يلتقط عودة متصفح النظام من Google/Microsoft، يسلّم الرابط
+  - الدوال: onCreate:48، onNewIntent:54، handle:60
+- `FocusActivity.java` (2377 سطراً) — شاشة التركيز (6.8-beta): بومودورو كامل أو مؤقّت حر بعرض ساعة TimerClockView (مسار ب)، وأقسام
+  - الدوال: tf:54، dispatchTouchEvent:84، dispatchToBase:96، isSwipeNavBlocked:101، onBackPressed:106، onConfigurationChanged:113، onCreate:128، onNewIntent:195، onResume:219، onPause:241، onDestroy:247، rebuild:271، confirmSwitch:305، buildUi:347، soundStatusSummaryAr:792، collapsibleSection:809، clockCustomizeEntry:878، buildBackgroundSection:928، backgroundTile:1027، applyBackgroundChoice:1080، wrapperBackground:1117، backgroundSlider:1136، clockSizeDp:1200، resizeClock:1211
+- `HelpActivity.java` (917 سطراً) — مساعدة وحول: شرح الميزات والقيود الصريحة وإصدار التطبيق. الصدق هنا مقصود: ما لا يستطيع التطبيق
+  - الدوال: onCreate:31، onSaveInstanceState:42، appVersion:48، buildUi:60، oneLine:871، compactSection:878، section:885
+- `LockActivity.java` (448 سطراً) — شاشة قفل التطبيق: PIN (4-8 أرقام) بلوحة أرقام، وبصمة/وجه اختيارياً عبر BiometricPrompt الإطاري
+  - الدوال: tf:37، onCreate:64، onDestroy:90، onBackPressed:97، buildUi:102، oneLine:215، onKey:221، refreshDots:232، submitPin:244، unlock:282، onWrongPin:288، prefs:304، isLockedOut:308، refreshLockout:312، showForgotDialog:330، biometricAvailable:387، showBiometricPrompt:391
+- `MainActivity.java` (3786 سطراً) — 
+  - الدوال: tf:71، checkFocusPhase:202، onCreate:213، onNewIntent:288، maybeLaunchOnboarding:300، handleIntent:313، onSaveInstanceState:386، onResume:402، onPause:435، syncQuietly:445، scheduleSync:462، maybeShowFinishedDialog:469، buildUi:534، isSwipeNavBlocked:696، onImeVisibilityChanged:703، dispatchTouchEvent:716، dispatchToBase:730، onBackPressed:736، onConfigurationChanged:753، buildTabletSidePane:767، onDestroy:800، buildHeader:809، updateSyncStatus:854، showDrawerListFilter:889
+- `OnboardingActivity.java` (619 سطراً) — معالج إعداد أول مرة: خطوات اختيارية كلها قابلة للتخطي، بحالة حية لكل خطوة (تم ✓ / لاحقاً). عند
+  - الدوال: onCreate:45، onSaveInstanceState:61، onResume:70، buildUi:82، advance:157، finishWizard:167، showStep:183، progressDots:258، stepCard:268، oneLine:292، actionButton:298، stepWelcome:307، stepDrive:380، notificationsGranted:410، stepNotifications:416، onRequestPermissionsResult:461، isAccessibilityServiceEnabled:475، stepBlock:495، stepAiKey:532، stepWidget:563، stepLock:588
+- `OrganizeActivity.java` (1635 سطراً) — شاشة «تنظيم» (6.0): كانبان، سلة مهملات، قوالب مهام، فلاتر ذكية محفوظة. المنطق النقي في
+  - الدوال: tf:31، organizeIcon:35، titledIconRow:46، onCreate:109، onSaveInstanceState:147، onResume:158، rebuild:168، rebuildToTop:181، updateTabStyles:193، fillColumn:201، sectionCard:216، sectionHeader:233، sectionHeader:243، toggleSection:311، buildUi:326، allTasks:406، persist:415، persistAll:428، note:440، buildKanban:449، kanbanAccent:608، kanbanColumnView:624، applyCardDensity:667، dayString:682
+- `ProductivityActivity.java` (288 سطراً) — ثبات التمرير (6.12-beta): هيكل ثابت وعمود يُملأ في مكانه بمرساة محفوظة، فلا عودة للأعلى عند
+  - الدوال: tf:23، onCreate:39، onSaveInstanceState:48، onResume:54، rebuild:63، oneLine:74، buildUi:80، fillColumn:107، showAddHabit:261
+- `SettingsActivity.java` (403 سطراً) — الإعدادات الرئيسية (0.6.26، حُدّثت في 0.6.31): بطاقات أقسام داكنة متناسقة مع الثيم (OLED أسود
+  - الدوال: onCreate:34، onSaveInstanceState:54، onResume:60، onPermissionsPromptClosed:97، rebuild:102، buildUi:117، oneLine:148، fillColumn:154، permissionsRow:207، sectionRow:264، rawSummary:329، summaryFor:336
+- `SettingsSectionActivity.java` (3780 سطراً) — صفحة قسم إعدادات مستقلة (0.6.26، حُدّثت في 0.6.31): نشاط فرعي واحد بمعامل قسم من
+  - الدوال: sectionIntent:60، appearanceGroupIntent:80، integrationIntent:92، onCreate:131، onSaveInstanceState:159، scrollStateKey:165، onResume:173، rebuild:213، buildUi:240، headerRow:301، pinnedPreview:332، refreshSoundPreview:352، soundPreview:368، widgetPreview:396، fillColumn:442، oneLine:483، compactSection:490، inGroup:499، buildAppearance:507، setSpeechLanguage:645، rawText:654، languageDisplayLine:661، showLanguagePickerDialog:669، choiceButton:673
+- `ShareCaptureActivity.java` (516 سطراً) — التقاط المشاركة (5.0): يستقبل ACTION_SEND / ACTION_SEND_MULTIPLE (text/plain و image/*) من أي
+  - الدوال: tf:44، onCreate:71، onNewIntent:84، parseShareIntent:95، buildUi:118، render:148، addCancelButton:269، setStatus:283، createTask:289، sendToAssistant:341، saveImagesOnly:381، copyImagesToAttachments:424، copyUri:453، decodePreview:485
+- `StatsActivity.java` (737 سطراً) — ثبات التمرير (6.12-beta): هيكل ثابت وعمود يُملأ في مكانه بمرساة محفوظة، فلا عودة للأعلى عند
+  - الدوال: tf:29، dispatchTouchEvent:46، dispatchToBase:58، isSwipeNavBlocked:63، onBackPressed:68، onConfigurationChanged:75، onCreate:81، onSaveInstanceState:91، onResume:97، onDestroy:109، rebuild:114، dayString:126، buildUi:130، fillColumn:167، oneLine:499، compactSection:506، statCard:522، commitmentCard:536، showGoalDialog:704
+- `SyncActivity.java` (2326 سطراً) — صفحات إعداد التكاملات (0.6.31): كل تكامل صفحة مستقلة بخياراته وحده — Google Drive (ملف المزامنة
+  - الدوال: onCreate:100، onSaveInstanceState:129، pageIndex:167، showPage:175، navigateBack:186، onBackPressed:195، scrollToHint:199، onResume:213، buildPage:235، pageTitle:327، rawText:339، buildHubPage:347، hubRow:363، driveSummary:383، externalSummary:389، bridgeSummary:395، languagesSummary:403، refreshHubSummaries:410، buildGooglePage:428، buildMicrosoftPage:440، buildBridgePage:449، buildDrivePage:461، buildLanguagesPage:804، packJson:917
+
+## منطق نقي قابل للاختبار
+
+- `AgentBrokerLogic.java` (803 سطراً) — وسيط أوامر الوكيل (Action Broker) — منطق نقي (0.6.37): أوامر مصرحة بمخطط ثابت لما يستطيع المستخدم
+  - الدوال: isBrokerType:36، isDestructive:41، allowedFields:66، str:138، bool:143، num:148، validate:157، parseColor:402، designCode:422، designFromText:484، sceneCode:513، sceneFromText:552، animationCode:581، colorOr:670، generateWav:680، writeAscii:724، writeIntLE:730، writeShortLE:737، describeAr:743، slotAr:795
+- `AiAttachmentLogic.java` (151 سطراً) — مرفقات رسالة الذكاء الاصطناعي (0.6.38) — منطق نقي: صور تُرسل base64 لنماذج الرؤية، ملفات نصية
+  - الدوال: kindFor:47، endsAny:88، clipText:96، promptWithAttachments:106، namesLine:133، allImages:144
+- `AiLogic.java` (1178 سطراً) — منطق مزوّدي الذكاء الاصطناعي الخالص (بلا أندرويد) حتى يُختبر على JVM: بناء طلبات
+  - الدوال: isCustomSetting:38، customSetting:44، customIdFromSetting:49، chatProviderFor:66، isAssistantSyncSetting:72، builtinApiProviders:77، isBuiltinApiProvider:81، resolveDefaultProvider:95، providerLabel:119، providerLabel:123، tr:136، f:140، defaultModel:152، legacyDefaultModel:160، migratedModel:172، suggestedModels:195، suggestedModels:199، providerGuidance:244، providerGuidance:248، keyUrl:284، needsApiKey:302، providerAppPackage:307، endpoint:313، streamEndpoint:344
+- `AppSelectLogic.java` (449 سطراً) — منطق اختيار التطبيقات المحظورة الخالص (بلا أندرويد) حتى يُختبر على JVM: تصنيف تقديري
+  - الدوال: setOf:184، isGame:192، isBrowser:202، isSocial:207، isVideo:214، isDistracting:223، matchesKind:227، selectKind:246، countKind:255، normalize:265، matchesSearch:298، filter:306، applyBulk:321، countSelectedInScope:346، packagesOf:361، clampFont:388، cellMinWidthDp:397، gridColumns:405، cellWidthDp:413، cellHeightDp:424، topPaddingDp:434، bottomPaddingDp:442، clampInsetDp:446
+- `AttachmentLogic.java` (318 سطراً) — منطق مرفقات نقي (0.6.34): تصنيف نوع الملف من MIME والامتداد، شارة امتداد مختصرة، بصمة محتوى
+  - الدوال: extensionOf:39، isOneOf:54، kindOf:65، isImage:117، badgeLabel:125، kindLabelKey:148، mimeFor:169، sha256Hex:220، toHex:235، duplicateIndex:248، sampleSize:261، sizeLabel:276، trimNum:284، clampZoom:291، clampPan:300، isSafeFileName:308
+- `BackgroundLogic.java` (832 سطراً) — منطق نقي للمسار البصري 6.6-beta: خلفيات إجرائية، ثيمات، تعتيم، وطرق عرض الشاشات. بلا أي اعتماد
+  - الدوال: clampBackground:70، effectiveBackground:75، isCustomSizeAllowed:81، customSampleSize:89، screenBit:112، defaultScreenMask:118، screenEnabled:125، withScreenEnabled:130، strengthFor:140، screenForActivity:149، clampScrimPct:164، scrimAlpha:174، minScrimPct:186، scrimAlpha:193، clampSoftDimPct:208، softDimAlpha:216، softBlurSampleFactor:224، combinedScrimAlpha:234، withAlpha:245، clampTheme:264، palette:312، hasSurfaceBottomBar:506، bottomStripColor:515، paintsBottomStrip:525
+- `BlockLogic.java` (192 سطراً) — منطق حظر التطبيقات الخالص (بلا أندرويد) حتى يُختبر على JVM. الحظر لا «يوقف» التطبيق قسراً —
+  - الدوال: isNeverBlocked:53، isNeverBlocked:63، pruneNeverBlocked:74، isSocialApp:86، socialLabel:94، isServiceListed:118، serviceHealth:143، serviceHealthTextAr:153، shouldBlock:178
+- `CaptureLogic.java` (207 سطراً) — منطق خالص لالتقاط المشاركة (5.0): استخراج عنوان مقترح وروابط من نص مشارك (ACTION_SEND) وبناء
+  - الدوال: extractLinks:22، trimLinkTail:33، stripLinks:47، extractTitle:58، extractTitle:62، isMeaningful:98، truncate:103، hostOf:114، buildNotes:132، assistantPrompt:155، assistantPrompt:159، extensionForMime:192
+- `CardStyleLogic.java` (440 سطراً) — منطق نقي لتشكيل بطاقات المهام والشريط العلوي (0.6.28، مسار 2): حدود رفيعة (hairline) ومسافات
+  - الدوال: summarySegments:72، summarySegments:76، joinNames:144، summaryText:154، summaryDescription:166، stepsComplete:177، summaryAvailableWidthDp:194، summaryMaxLines:201، estimateTextWidthDp:210، fitSummary:228، fits:253، truncateText:262، truncateFileName:272، strokePx:300، softBorderColor:310، selectedBorderColor:315، cardPadStartDp:326، cardPadEndDp:330، cardPadVDp:334، gridPadHDp:338، gridPadVDp:342، gridMinHeightDp:346، cardGapDp:355، metaTopMarginDp:360
+- `CategoryIconLogic.java` (1388 سطراً) — منطق أيقونات التصنيف/المشروع (0.6.28، مسار 3) — Java خالص بلا أندرويد حتى يُختبر على JVM مثل
+  - الدوال: kindPrefix:46، kindFromPrefix:50، isKnownIcon:95، drawableIconKey:104، labelKeyAr:109، defaultIconKey:117، isPaletteColor:143، isCustomColor:152، colorArgb:166، defaultColorKey:178، softBackgroundArgb:208، strokeWidthPx:253، iconBoxPx:258، selectedFrameWidthPx:264، tileBackgroundArgb:272، readableInkArgb:282، shift:301، clampScale:347، textClearanceVDp:356، chipPadVDp:366، chipPadStartDp:371، chipPadEndDp:376، iconLabelGapDp:381، rowIconDp:390
+- `ClockColorLogic.java` (973 سطراً) — ألوان RGB لساعة التركيز (6.9-beta): منطق نقي بلا أي اعتماد على Android، الألوان قيم ARGB int كما
+  - الدوال: styleIds:69، isKnownStyle:74، canonicalStyleId:82، isLegacyStyleId:95، normalizeStyleId:104، normalizePhase:114، argb:132، rgb:140، alpha:144، red:148، green:152، blue:156، channel:161، withAlpha:177، withChannel:182، clampChannel:204، clampPct:208، parseHex:218، tryParseHex:227، isValidHex:242، hexDigit:246، toHexRgb:254، toHexArgb:259، formatHex:269
+- `ClockCustomizeLayoutLogic.java` (195 سطراً) — ميزانية تخطيط صفحة «تخصيص الساعة يدوياً» (6.11-beta): منطق نقي بلا Android يضمن أن منطقة الخيارات
+  - الدوال: reservedDp:74، minOptionsDp:89، previewCapDp:100، optionsViewportDp:120، fixedPreviewFrameDp:145، phaseChipWidthDp:159، phaseChipHeightDp:169، phaseBlockHeightDp:179، clampInt:185، clampFloat:189
+- `ClockDisplayLogic.java` (2055 سطراً) — منطق عرض ساعة التركيز (6.9-beta): أنماط العرض والحركة واتجاه العدّ وحسابات التقدّم والتنسيق
+  - الدوال: defaults:319، normalizeStyle:326، isValidStyle:330، styleId:335، allStyleIds:340، allStyles:345، isValidStyleId:351، styleFromId:356، styleFromIdOrMinusOne:361، resolveActiveStyle:379، profileKey:385، isCircularStyle:390، needsContinuousFrames:404، normalizeMotion:417، normalizeCountDirection:421، normalizeCapStyle:425، normalizeMarkerMode:429، normalizeDigitWeight:433، normalizeDigitStyle:437، normalizeSecondsMode:441، normalizeThicknessPct:446، normalizeFontPct:450، normalizeSizePct:454، normalizeAspectPct:458
+- `ClockIntegrationLogic.java` (366 سطراً) — طبقة دمج ساعة التركيز (6.9-beta): الربط النقي بين مسار الأشكال/الهندسة (ClockDisplayLogic) ومسار
+  - الدوال: canonicalId:26، canonicalId:34، styleIndex:39، idsMatch:51، colorStorageKey:60، legacyColorStorageKey:65، colorPhase:83، geometryToMap:96، putNum:124، num:163، flag:171، colorLayerNameAr:210، normalizeLayer:239، layerColor:244، setLayerColor:276، backingAlpha:321، worstDigitsContrast:332، fitSizeDp:355
+- `ClockTemplateLogic.java` (1078 سطراً) — قوالب شكل ساعة التركيز المخصصة (6.9-beta): منطق نقي بلا Android. القالب = اسم + معرّف نمط +
+  - الدوال: isValidName:145، nameKey:159، isValidGeometryKey:164، geometryRange:182، range:261، tr:269، tf:273، validate:282، validate:286، requireValid:343، requireValid:347، find:355، containsName:366، names:371، add:385، add:390، remove:413، merge:430، merge:435، apply:450، apply:454، copyList:459، exportJson:479، exportJson:483
+- `CustomSoundLogic.java` (176 سطراً) — منطق نقي لصوت حركة الثواني وصوت الإشعار المخصصين (0.6.33، مسار 2). بلا اعتماد على Android حتى
+  - الدوال: isValidSlot:25، slotFileName:30، maxDurationMs:48، validateImport:63، sanitizeVolume:95، volumeGain:100، shouldTick:111، tickServiceShouldRun:139، nextTickDelayMs:149، useCustomTick:159، resolveNotificationTone:169
+- `DeviceChecklistLogic.java` (236 سطراً) — قائمة فحص اختبار على جهاز حقيقي (6.13-beta): نص خالص بست لغات الواجهة يُعرض في مساعدة التطبيق
+  - الدوال: indexFor:219، title:228، body:233
+- `DisplayLogic.java` (631 سطراً) — منطق نقي لإعدادات المظهر والشاشة (6.1-beta): قيم افتراضية وحدود آمنة وحسابات هوامش النظام وعرض
+  - الدوال: defaults:84، fixDisplay:92، clamp:111، clampInt:128، clampFloat:138، densityFactor:144، scaledPadding:160، scaledCorner:165، navTabHeightDp:172، navTextSp:183، topInsetPx:198، bottomInsetPx:208، kanbanColumnWidthDp:219، isRtl:227، isRtl:236، listBottomClearanceDp:257، fabBottomMarginDp:263، unifiedInsets:301، nonNeg:329، headerNeedsTwoRows:339، focusRingDp:352، scrollBottomClearanceDp:363، chipMinWidthDp:370، isArabicScriptLang:400
+- `DrawerLogic.java` (619 سطراً) — منطق القائمة الجانبية (Drawer) الخالص لشاشة «مهامي» (0.6.27) بلا أي اعتماد على Android، قابل
+  - الدوال: indexOf:87، isItem:95، labelKey:100، destination:106، movedTo:140، organizeTabFor:167، clampOrganizeTab:181، isInboxTask:195، countFor:231، isSelected:252، panelWidthDp:302، startsAtEdge:316، openSign:324، shouldEngageOpen:332، shouldEngageClose:339، shouldEngage:343، verticalDominant:351، clampFraction:357، fractionForDrag:366، settleOpen:378، translationDp:391، scrimAlpha:397، isOverPanel:404، isMainSection:446
+- `DuplicateLogic.java` (731 سطراً) — منطق تكرار مهمة واكتشاف المكررات خالص لإصدار 6.0 (بلا أندرويد، قابل للاختبار على JVM). ملف إضافي
+  - الدوال: duplicate:42، duplicate:47، normalizeTitle:78، findDuplicates:140، duplicatesOf:190، hasDuplicates:203، uniqueByUuid:213، findLikelyDuplicates:251، clusterCompatible:331، likelyDuplicateUuids:347، completenessScore:363، chooseKeeper:403، mergeGroup:431، mergeInto:458، reminderDateString:568، unionNames:579، splitNames:594، join:604، isBlank:613، similarity:631، isSimilar:641، findSimilar:649، findSimilar:684، clampThreshold:690
+- `EisenhowerLogic.java` (175 سطراً) — منطق مصفوفة آيزنهاور خالص (0.6.26، بلا أندرويد، قابل للاختبار على JVM): اشتقاق أربعة أرباع من
+  - الدوال: isImportant:94، isUrgent:99، quadrantOf:105، matrix:119، totalOpen:139
+- `ExternalSyncLogic.java` (1363 سطراً) — منطق المزامنة الخارجية الخالص (6.12-beta): Google Tasks و Microsoft To Do عبر OAuth 2.0 رسمي +
+  - الدوال: tr:74، f:78، providerNameAr:82، providerKey:86، scopeFor:90، base64Url:100، generateVerifier:128، generateState:135، challengeS256:142، isValidVerifier:151، constantTimeEquals:169، clientIdErrorAr:187، clientIdError:191، microsoftRedirectUri:225، redirectUriFor:230، urlEncode:238، pctEncode:247، pctDecode:266، buildAuthUrl:276، buildTokenForm:298، parseRedirectParams:329، isOurRedirect:354، parseJson:370، parseJson:374
+- `FocusAlarmLogic.java` (183 سطراً) — منطق اعتمادية أصوات مؤقّت التركيز عند انطفاء الشاشة (0.6.33) — نقي بلا اعتماد على أندرويد حتى
+  - الدوال: exactPermissionRequired:31، useExactAlarm:40، alarmKind:48، shouldScheduleHandler:56، handlerDelayMs:65، alertKey:79، shouldAlert:84، recordAlert:98، wakeLockTimeoutMs:126، receiverWakeLockTimeoutMs:132، exactStatusArabic:154، needsExactPermission:170، batteryStatusArabic:175
+- `InfoNoteLogic.java` (31 سطراً) — منطق نقي لنمط «عنوان مختصر + أيقونة معلومات ⓘ» (0.6.35): الشروح الطويلة لا تُعرض ممتدة في
+  - الدوال: isLongNote:15، dialogTitle:27
+- `KanbanLogic.java` (367 سطراً) — منطق لوحة كانبان خالص لإصدار 6.0 (بلا أندرويد، قابل للاختبار على JVM): تجميع المهام في أعمدة حسب
+  - الدوال: columnOf:112، boardByStatus:127، boardByProject:151، boardByProject:160، projectName:201، moveToColumn:219، moveToProject:263، applyMove:277، moveChangesTask:293، sorted:343، shiftDate:349
+- `LanguagePackLogic.java` (769 سطراً) — حزم اللغات القابلة للتصدير/الاستيراد (منطق نقي، JVM):
+  - الدوال: fallbackValue:102، modeFor:111، isCustomMode:115، modeRtl:122، modeId:126، exportJson:137، exportBuiltInJson:175، exportFileName:185، idForName:191، slug:199، parse:225، asString:319، shorten:323، validateName:330، validateCode:343، validateValue:356، matchesSearch:468، sampleOf:766
+- `LanguageRefreshLogic.java` (166 سطراً) — منطق إعادة تهيئة اللغة (0.6.14): قرار نقي قابل لاختبار JVM يحدّد هل الشاشة المعروضة بُنيت
+  - الدوال: signature:23، savedValueForChoice:53، effectiveForChoice:65، choiceChangesMode:74، selectionSignature:84، isStale:94، shouldRecreate:103، shouldRefreshSurfaces:117، canRestoreScrolls:128، clampPosition:133
+- `LockOnAppLogic.java` (214 سطراً) — منطق «قفل على مهامي» الخالص (بلا أندرويد) حتى يُختبر على JVM.
+  - الدوال: isActive:91، isRecentsClass:102، isCallPackage:108، isExemptForeground:117، shouldReturn:146، shouldBlockExternalLaunch:168، isEmergencyNumber:189، parseImePackage:206
+- `MissedReminderLogic.java` (235 سطراً) — منطق نقي لتنبيه فوات التذكير (0.6.25): متى يُعدّ تذكير لم يصل «فائتاً» يستحق العرض على المستخدم،
+  - الدوال: key:49، keyUuid:55، keyReminderAt:63، isValidKey:75، classify:83، isMissed:96، detectMissedKeys:119، mergePending:154، keysToNotify:188، rescheduleAfterOneHour:202، tomorrowMorning:210، pruneKeys:225
+- `PermissionsPromptLogic.java` (219 سطراً) — منطق قائمة الصلاحيات المنبثقة (0.6.34) النقي: متى تظهر تلقائياً، وما حالة كل صف وزرّه، دون أي
+  - الدوال: epochForVersionName:62، leadingNumber:74، triggersPrompt:90، notificationsMissing:98، exactMissing:106، missingTriggerCount:111، shouldPrompt:125، runtimeAction:147، exactState:159، exactAction:171، batteryState:180، batteryAction:188، filesState:193، accessibilityState:198، accessibilityAction:206، dialogHeightPx:214
+- `PinLogic.java` (133 سطراً) — تجزئة PIN مملّحة (SHA-256 مع ملح عشوائي وتكرار) — منطق خالص قابل للاختبار. لا يُخزَّن الرقم نفسه
+  - الدوال: isValidPin:33، shouldRequireLock:47، create:62، needsUpgrade:69، roundsOf:73، verify:87، hash:104، concat:118، encode:126، decode:130
+- `PomodoroLogic.java` (124 سطراً) — منطق بومودورو الخالص (بلا اعتماد على أندرويد) حتى يُختبر على JVM: انتقالات المراحل، المدد، والبدء
+  - الدوال: clamp:60، durationMinutes:64، phaseLabel:71، isBreak:77، afterPhase:88، maxCatchUpPhases:116، dndShouldBeOn:121
+- `ProductivityLogic.java` (1517 سطراً) — منطق إنتاجية خالص لإصدار 5.0 (بلا أندرويد وبلا قاعدة بيانات، قابل للاختبار على JVM): عادات،
+  - الدوال: habitStats:69، habitStatsFromTimestamps:95، currentStreak:107، longestStreak:111، adherenceRate:116، doneToday:123، dayIndexes:127، dayIndexOf:141، currentStreak:151، longestStreak:159، countInWindow:171، projectStats:207، categoryDistribution:266، summarize:314، completionRate:336، weeklyCompletion:360، focusMinutesByHour:433، bestFocusHours:457، tr:523، tf:527، morningPlan:536، morningPlan:540، morningPlanText:563، morningPlanText:567
+- `QuietHoursLogic.java` (115 سطراً) — منطق نقي لساعات الهدوء (0.6.25): نافذة يومية يختار المستخدم بدايتها ونهايتها (قد تعبر منتصف الليل
+  - الدوال: sanitizeMinuteOfDay:40، isQuietMinute:49، isQuietAt:60، decision:72، quietEndAt:83، adjustRepeatAt:102
+- `RecurrenceLogic.java` (147 سطراً) — 
+  - الدوال: labelAr:20، label:25، advanceDate:43، advanceTime:50، advance:58، parseDate:65، formatDate:82، todayString:86، nextOccurrence:97، daysBetween:141
+- `ReminderGroupLogic.java` (135 سطراً) — منطق نقي لتجميع إشعارات التذكير (0.6.25): قرار متى تُجمَع الإشعارات في مجموعة أندرويد رسمية
+  - الدوال: withinWindow:44، memberUuids:55، shouldSummarize:71، shouldGroupArrival:79، membersAfterRemoval:87، summaryActionAfterRemoval:107، pruneEntries:117
+- `ReminderLogic.java` (96 سطراً) — منطق نقي لخيار «تذكير دقيق بالساعة» (6.2-beta): قرار دقيق/غير دقيق بحسب خيار المستخدم وإذن النظام
+  - الدوال: permissionRequired:45، useExactAlarm:53، needsPermissionRequest:63، statusCode:69، statusTextArabic:77
+- `ReminderSoundLogic.java` (321 سطراً) — منطق نقي لنغمة تذكير المهام واهتزازها والغفوة المرنة (0.6.25). بلا أي اعتماد على Android حتى
+  - الدوال: legacyChannelDeletable:44، sanitizeTone:109، toneNameAr:113، toneAsset:118، sanitizeVolume:122، volumeGain:130، sanitizeVibrate:151، vibrateNameAr:155، vibrationPattern:163، alertDecision:197، decisionPlaysSound:218، decisionVibrates:222، sanitizeSnooze:239، snoozeNameAr:243، snoozeTarget:254، encodeSnooze:280، decodeSnooze:285، effectiveReminderAt:303، snoozeStale:315
+- `ReminderTimingLogic.java` (172 سطراً) — منطق نقي لتوقيت التذكيرات (0.6.25): تنبيه مبكر قبل الموعد وتذكير متكرر إن لم يستجب المستخدم. بلا
+  - الدوال: sanitizeTaskAdvance:47، sanitizeDefaultAdvance:53، sanitizeRepeatInterval:59، sanitizeRepeatMax:67، effectiveAdvanceMinutes:73، earlyFireAt:83، nextRepeatAt:93، shouldRepeat:106، indexOf:118، advanceLabelAr:126، earlyBodyAr:144، repeatIntervalLabelAr:158
+- `ScrollStabilityLogic.java` (558 سطراً) — ثبات التمرير الشامل (6.12-beta): لا قفز ولا اهتزاز عند لمس زر/مفتاح/منزلق/اختيار في أي شاشة.
+  - الدوال: maxScroll:46، clampScroll:51، chooseAnchor:60، scaledOffset:74، restoreTarget:90، compensatedTarget:119، mirrorHorizontal:133، encodeKeys:146، decodeKeys:159، encodeInts:169، decodeInts:181
+- `SettingsAppearanceLogic.java` (447 سطراً) — منطق «تناسق واستعادة» في المظهر والواجهة: لقطة مظهر كاملة، وتناسق تلقائي، وشكل أصلي افتراضي،
+  - الدوال: decode:187، clampSnapshot:238، original:278، harmonize:290، isHarmonious:304، capture:311، apply:356، applyHarmony:387، applyOriginal:397، saveUndo:405، undoSnapshot:417، undoAction:422، hasUndo:428، undo:436، clearUndo:444
+- `SettingsInventoryLogic.java` (722 سطراً) — جرد إعدادات «مهامي» الكامل (0.6.26، حُدّث في 0.6.31): منطق نقي بلا Android يصف كل إعداد/خيار قائم
+  - الدوال: integrationTarget:96، c:220، l:224، i:228، gc:233، gl:238، sections:446، entries:450، section:455، isHubSection:464، isKnownSection:469، hasSectionPage:477، destinationForSection:485، integrationPages:493، isIntegrationPage:498، integrationPagesForEntry:510، entriesIn:527، appearanceGroups:536، appearanceGroup:541، isAppearanceGroup:550، entriesInAppearanceGroup:555، appearanceGroupOf:566، countsByAppearanceGroup:575، appearanceGroupHasPinnedPreview:587
+- `SettingsPreviewLogic.java` (182 سطراً) — ميزانية إطار المعاينة الثابت لصفحات الإعدادات الفرعية (0.6.26): منطق نقي بلا Android يعمّم درس
+  - الدوال: clampType:80، reservedDp:90، minOptionsDp:102، desiredHeightDp:107، minHeightDp:115، frameWidthDp:123، frameHeightDp:132، frameDp:146، optionsViewportDp:158، isCompactFrame:168، clampFont:172، clampInt:179
+- `SoundLogic.java` (1713 سطراً) — منطق الصوت الخالص (6.6-beta، وُسّع في 6.8-beta) بلا اعتماد على أندرويد حتى يُختبر على JVM: أنواع
+  - الدوال: soundNameAr:87، eventNameAr:105، choiceNameAr:124، clampChoice:129، defaultChoiceForEvent:134، defaultToneChoices:147، autoStopNameAr:164، clampAutoStop:171، ambientActionOnTransition:194، stopAmbientOnManualSessionEnd:210، eventForTransition:221، eventForManualStart:236، alertAction:255، alertPlaysTone:263، alertVibrates:267، focusAction:293، clamp:310، clampLevel:314، levelToGain:319، pickerSelection:758، pickerSelectedCount:768، applyPickerSelection:784، pickerBadgeRadius:803، pickerCircleRadius:808
+- `SpeechInputLogic.java` (1328 سطراً) — منطق الإدخال الصوتي الخالص بلا أي اعتماد على Android، قابل للاختبار على JVM:
+  - الدوال: languageTag:138، promptKey:154، descriptionKey:161، buildSpec:168، localeTag:177، buildInAppSpec:215، normalizeSpeechTag:230، allLetters:262، allDigits:269، languageOf:277، isSupportedLanguage:282، knownRegionFallbacks:294، addUnique:316، languageFallbackChain:329، closestSupportedLanguage:358، attemptPlan:423، attemptPlan:433، isLanguageError:465، pickTranscript:575، mergeTranscript:601، transition:660، isActive:688، canStart:693، canStop:698
+- `StrictLockLogic.java` (42 سطراً) — قفل التعديل في الوضع الصارم (6.13-beta) — منطق خالص قابل للاختبار.
+  - الدوال: isEditLocked:22، formatRemaining:32
+- `SwipeNavLogic.java` (332 سطراً) — منطق التنقل بالسحب بين الأقسام الرئيسية الخالص (6.12-beta) بلا أي اعتماد على Android، قابل
+  - الدوال: indexOf:79، isMainSection:87، sectionAt:92، sectionForActivity:101، showsBottomNav:117، needsBackButton:126، labelKey:142، logicalDx:151، deltaFor:156، targetFor:167، shouldEngage:178، verticalDominant:187، decide:197، translationDp:224، progress:235، clampIndicator:247، indicatorForSwipe:257، indicatorBetween:274، physicalSlot:283، contentEnterSign:293، contentExitSign:302، reducedMotion:311، motionDurationMs:316، pendingTransitionValid:324
+- `SyncLogic.java` (966 سطراً) — منطق مزامنة خالص (5.0) — بلا أي اعتماد على أندرويد، قابل لاختبار JVM مباشرة
+  - الدوال: backoffDelayMs:48، shouldAutoRetry:58، tr:86، f:90، errorInfo:121، errorInfo:125، classifyError:201، classifyError:209، classifyMessage:256، classifyMessage:260، isRetryable:268، errorKindLabelAr:272، errorKindLabel:276، containsAny:295، shouldWrite:309، shouldSyncOnForeground:318، pendingAfterChange:327، pendingAfterUpload:335، formatPendingAr:339، formatPending:343، shouldNotifyFailure:354، fingerprint:361، shortFingerprint:380، extractExportedAt:388
+- `TabletLogic.java` (12 سطراً) — 
+  - الدوال: twoPane:9
+- `TaskBridgeLogic.java` (1350 سطراً) — جسر عام لأي تطبيق مهام (6.12-beta): استيراد/تصدير JSON وCSV وMarkdown بمنطق خالص قابل للاختبار
+  - الدوال: tr:40، f:44، formatName:48، fileNameFor:52، mimeFor:60، detectFormat:67، contentErrorAr:88، contentError:92، decodeUtf8:134، sanitize:141، parseImport:171، parseImport:175، deterministicUuid:212، baseTask:223، parseJsonImport:246، firstString:339، truthy:350، parseDone:360، normalizeDue:377، pad2:394، parsePriority:398، parseTags:420، parseTimeValue:445، exportCsv:482
+- `TemplatesLogic.java` (660 سطراً) — منطق قوالب المهام/المشاريع خالص لإصدار 6.0 (بلا أندرويد، قابل للاختبار على JVM): نموذج قالب بمهام
+  - الدوال: builtInTemplates:126، instantiate:241، instantiate:246، instantiate:277، instantiateRaw:282، templateFromTasks:338، validate:392، toJson:448، toJson:463، appendTemplateJson:469، fromJson:511، parseTemplates:542، parseTemplate:546، parseTemplateTask:595، firstNonEmpty:646، safe:651، isValidDate:655
+- `TodayLogic.java` (382 سطراً) — تعريف موحّد لقسم «اليوم» (إصلاح بلاغ: مهمة استحقاقها بعد 8 أيام وتذكيرها اليوم 22:23 لم تظهر في
+  - الدوال: todayString:94، dayStartMs:104، dayEndMs:118، isValidDueDate:128، parseDay:133، daysInMonth:151، isSameLocalDay:167، inDay:173، evaluate:183، evaluateNow:243، isUpcoming:251، alertStateFor:264، annotate:285، selectToday:299، countToday:334، groupOf:344، sortToday:354
+- `TopSearchLogic.java` (122 سطراً) — منطق بحث مهام العلوي الخالص (0.6.29) بلا أي اعتماد على Android، قابل للاختبار على JVM: حالة واحدة
+  - الدوال: normalize:19، backAction:27
+- `TransitionLogic.java` (621 سطراً) — منطق انتقالات الشاشات الخالص (0.6.20) بلا أي اعتماد على Android، قابل للاختبار على JVM: نمط
+  - الدوال: clampStyle:59، clampSpeed:64، effectiveStyle:72، animates:81، durationMs:89، exitDurationMs:107، indicatorDurationMs:117، dialogDurationMs:125، enterSign:138، exitSign:144، enterFrom:217، exitTo:261، dragTransform:292، dialogEnterFrom:326، isExcludedScreen:351، shouldAnimateOpen:366، shouldAnimateReturn:377، shouldAnimateSectionTap:402، shouldAnimateExistingSectionReturn:414، pendingValid:432، enterTransformAt:463، remainingEnterMs:479
+- `TrashLogic.java` (238 سطراً) — منطق سلة مهملات خالص لإصدار 6.0 (بلا أندرويد، قابل للاختبار على JVM).
+  - الدوال: isInTrash:34، deletedAtOf:42، trash:51، trashCount:75، daysInTrash:84، softDelete:97، restore:111، restoreAll:122، expiresAt:131، isExpired:141، isExpired:146، expired:154، expired:163، expiringSoon:171، summarize:211، summarize:231، safeTitle:235
+- `VoiceLifecycleLogic.java` (689 سطراً) — منطق دورة حياة التعرف الصوتي الخالص (0.6.17) بلا أي اعتماد على Android، قابل للاختبار على JVM،
+  - الدوال: shouldSendPreferOffline:48، decideAfterSegmentEnd:216، decideEstablishedFailure:240، isTransientError:273، isNetworkishError:288، retryDelayMs:334، decideTransient:352، releaseAction:459، classifyConnectivity:492، diagnoseNetworkError:520، orderEngines:587، alternatePriority:621، hasNextEngine:627، nextEngineIndex:632
+- `VoiceSendLogic.java` (39 سطراً) — منطق نقي لسلوك السهم الأخضر بعد التسجيل الصوتي وشفافية التنفيذ (0.6.36): في شاشة المساعد يُرسل
+  - الدوال: shouldSendDirectly:22، batchSummaryAr:29
+
+## واجهات مساعدة
+
+- `AiAttachUi.java` (694 سطراً) — واجهة إرفاق الذكاء (0.6.40): لوحة سفلية بتصميم التطبيق بدل حوار منبثق رمادي، وعارض صور داخلي بملء
+  - الدوال: optionRow:145، galleryHeaderButton:444، loadThumb:488، bar:619، barButton:629، shareImage:640، saveToGallery:659
+- `AiClockUi.java` (196 سطراً) — قسم قوالب ساعة الذكاء الاصطناعي (0.6.44) في شاشة تخصيص الساعة: مكان خاص لتصاميم الذكاء، تطبيقها
+  - الدوال: saveAsMine:145
+- `AssistantUi.java` (395 سطراً) — بناء فقاعات المحادثة ورقائق المزوّدين والأزرار السريعة (نُقل حرفياً من AssistantActivity في
+- `AttachmentUi.java` (426 سطراً) — واجهة مرفقات المهام (0.6.34): بلاطة مربعة ثابتة المقاس (مصغرة صورة تلقائية، أو أيقونة نوع بلون
+  - الدوال: kindGlyph:66
+- `CardStyleUi.java` (197 سطراً) — عروض تشكيل البطاقات والشريط العلوي (0.6.28، مسار 2) فوق قياسات ومنطق CardStyleLogic النقي: خلفية
+- `ClockCustomizeUi.java` (2237 سطراً) — لوحة «تخصيص الساعة يدوياً» (6.9-beta، وثبات حركة 6.10-beta): اختيار الشكل من 13، هندسة ملفه
+  - الدوال: setColorPicker:90، hasColorPicker:95، create:169، buildPanel:178، buildPanel:187، sectionsComplete:208، scrollCompensation:224، chipScrollTarget:233، fixedPreviewFrameDp:252
+- `CustomSoundUi.java` (365 سطراً) — واجهة صوت حركة الثواني وصوت الإشعار المخصصين (0.6.33) مشتركة بين قسم «الأصوات والتنبيهات» وشاشة
+  - الدوال: buildTickSection:39، buildNotificationSection:135، statusText:159، actionRow:199، confirmDelete:299، importResultMessageAr:327، buttonRow:348، oneLine:360
+- `DrawerUi.java` (1098 سطراً) — درج موحّد واحد للصفحات الأربع (0.6.28): نفس الهوية (عنوان «مهامي» + شارة تجريبي + عدّادات) ونفس
+  - الدوال: attach:167، onResume:207، onConfigurationChanged:213، detach:225، menuButton:253، isOpen:279، isVisibleOrDragging:284، isSwipeNavBlocked:292، open:297، close:328، toggle:335، handleBackPressed:344، buildOverlay:352، applyDrawerInsets:557، buildItem:577، itemAccent:663، refresh:692، syncStatusText:767، activate:799، manualSync:857، animateTo:894، applyFraction:923، hideKeyboard:935، dispatchTouchEvent:950
+- `ExternalSyncUi.java` (497 سطراً) — صفحة مزوّد مزامنة خارجية واحد (0.6.31): بطاقة الخدمة المطلوبة وحدها (Google Tasks أو Microsoft To
+  - الدوال: buildCard:117، directionButton:330، confirmDisconnect:353، confirmClearMappings:389، copyText:419، setupValuesText:432، setupText:451
+- `LanguagePickerUi.java` (256 سطراً) — منتقي لغة واحد مشترك (0.6.29) يستدعيه إعدادات «المظهر واللغة» وعنصر اللغة في القائمة الجانبية
+  - الدوال: directionLabel:28، displayLine:33، drawerLabel:63، saveChoice:95، applyChoice:109، show:115، languageRow:228
+- `PermissionsPromptUi.java` (663 سطراً) — قائمة صلاحيات منظمة منبثقة (0.6.34): حالة حية لكل صلاحية يحتاجها التطبيق فعلاً وزر تفعيل مباشر،
+  - الدوال: prefs:60، currentEpoch:64، markShown:79، notificationsGranted:85، microphoneGranted:91، accessibilityEnabled:96، notificationsAsked:104، microphoneAsked:112، summaryForSettings:130، maybeShowOnLaunch:145، showFromSettings:167، refreshIfShowing:174، handlePermissionResult:181، dismissFor:193، show:200، applyDialogSize:300، resizeIfShowing:315، rebuildRows:331، buildRow:355، badgeLabel:543، badgeColor:556، onRowAction:565، openNotificationSettings:644، openAppDetails:654
+- `ReminderSnoozeUi.java` (78 سطراً) — حوار الغفوة المرنة داخل التطبيق (0.6.25): 10 دقائق/ساعة/غداً صباحاً من قائمة المهمة، وهي الخيارات
+  - الدوال: show:23
+- `SettingsPreviewUi.java` (786 سطراً) — مكوّنات معاينة حية ثابتة الإطار لصفحات الإعدادات الفرعية (0.6.26)، على نمط عارض تخصيص الساعة
+  - الدوال: appearance:53، transition:58، sound:63، widget:68، create:73، frameDp:81
+- `SoundUi.java` (1503 سطراً) — واجهة صوت التركيز (6.8-beta) قسمان مستقلان لشاشة التركيز القابلة للطي: خلاط (تشغيل/إيقاف وإزالة
+  - الدوال: build:55، buildMixer:68، localIds:418، localSubtitle:425، recipesRow:442، styleRecipeChip:491، refreshRecipeSelection:507، showSaveRecipeDialog:519، showDeleteRecipeDialog:556، confirmDeleteLocal:578، buildTones:609، toneRow:786، showToneDialog:830، showAutoStopDialog:866، pickerThumb:934، stylePickerCell:1073، showSoundPicker:1094، saveAndApply:1272، toggleLabelAr:1281، refreshToggle:1287، requestNotificationPermissionIfNeeded:1294، channelRow:1309، styleChannelToggle:1412، sliderRow:1426
+- `TaskBridgeUi.java` (289 سطراً) — صفحة «جسر تطبيقات المهام» المستقلة (0.6.31): تصدير/استيراد JSON وCSV وMarkdown عبر SAF ومشاركة
+  - الدوال: showPreview:218، confirmUndo:256
+- `TopSearchUi.java` (408 سطراً) — بحث «مهامي» وحده داخل صف ترويستها نفسه (0.6.29): قائمة | حقل بوزن 1 ومسح متراكب داخله | ميكروفون
+  - الدوال: buildRow:102، iconButton:210، view:231، bindTitle:244، searchButton:253، field:283، isExpanded:289، query:293، toggle:298، open:307، close:319، clear:334، submit:342، handleBackPressed:350، hideKeyboard:357، syncFieldFromState:367، applyState:381
+
+## ذكاء ووكيل
+
+- `AgentActionFormat.java` (333 سطراً) — الوصف العربي لإجراءات الوكيل وحالة المهام (نُقل حرفياً من AgentActions في 6.2-beta لتقليل حجم
+  - الدوال: priorityLabelAr:23، priorityLabel:27، recurrenceLabelAr:33، recurrenceLabel:37، describeAction:69، describeAction:73، bulkOpLabelAr:180، bulkOpLabel:184، describeTaskState:277، describeTaskState:281
+- `AgentActions.java` (2549 سطراً) — نواة وكيل الذكاء 6.0: منطق نقي قابل للاختبار على JVM (بلا Android APIs).
+  - الدوال: isReversible:259، requiresApprovalAlways:264، decide:276، decideBatch:294، decideBatch:309، decisionLabelAr:318، decisionLabel:322، permissionLabelAr:332، permissionLabel:336، permissionFromSetting:354، permissionToSetting:363، priorityLabelAr:373، priorityLabel:377، recurrenceLabelAr:381، recurrenceLabel:385، describeAction:389، describeAction:393، bulkOpLabelAr:397، bulkOpLabel:401، describeTaskState:405، describeTaskState:409، safeTitle:413، safeTitle:417، parse:424
+- `AgentActivityLog.java` (306 سطراً) — سجل نشاط وكيل الذكاء 6.0: نموذج محلي نقي (تسلسل/تحليل JSON بلا Android). المنسّق يحفظ النص الناتج
+  - الدوال: newEntry:68، fromApplyResult:91، appendCapped:115، appendCapped:126، trimToCap:133، markBatchUndone:145، entriesForBatch:158، recentBatchIds:169، toJson:186، appendField:214، parseJson:225، parseEntry:249، text:272، number:278، clean:292
+- `AgentBrokerExecutor.java` (1031 سطراً) — منفّذ أوامر الوسيط على الجهاز (0.6.37): فحص مسبق كامل قبل أي تغيير (قفل صارم/وجود لغة أو
+  - الدوال: preflight:52، createsLanguage:176، isBuiltIn:188، languagePackError:257، quote:266، undoDir:284، saveDomainSnapshot:289، restoreDomainSnapshot:364، restoreSound:462، copyIfExists:474، restoreFile:490، writeText:500، readText:509، readBytes:513، moveSnapshot:529، pruneSnapshots:539، execute:556، executeOne:568، executePomodoro:705، executeSetting:762، executeMediaGenerate:811، renderBackground:857، sceneFromPrompt:938، drawTreeLine:961
+- `AgentExecutor.java` (283 سطراً) — تنفيذ إجراءات وكيل الذكاء على قاعدة البيانات (6.0) — مشترك بين شاشة المساعد وروتينات الخلفية.
+  - الدوال: executeReply:105، currentTasks:144، providerLabel:153، saveSnapshot:167، rollbackTasks:195، canUndoBatch:218، undoBatch:223، join:275
+- `AgentJson.java` (305 سطراً) — استخراج JSON من رد النموذج وتحليله الصارم واقتباسه (نُقل حرفياً من AgentActions في 6.2-beta؛ منطق
+- `AgentRoutineJobService.java` (228 سطراً) — روتينات ذكاء مجدولة (6.0): فحص دوري عبر JobScheduler، وتشغيل الروتين المستحق بمزوّده وصلاحياته.
+  - الدوال: schedule:29، onStartJob:44، onStopJob:62، runDueRoutines:67، runRoutine:82، hasKey:170، visibleTasks:175، notifyUser:184
+- `AgentRoutines.java` (454 سطراً) — روتينات وكيل مجدولة 6.0: نموذج نقي (بلا Android) لتعليمات دورية ينفّذها الوكيل (مثل «كل صباح رتّب
+  - الدوال: newRoutine:99، validate:124، validate:128، isValid:168، weekdayNameAr:172، weekdayName:176، dueSlotAt:191، isDue:200، isMissed:205، isMissed:210، nextScheduledAfter:215، nextRunAt:239، dueRoutines:245، earliestNextRunAt:256، markRun:270، isSchedulable:276، slotAtOrBefore:280، setTimeOfDay:298، toJson:307، appendField:340، parseJson:351، parseRoutine:378، text:409، number:414
+- `AgentStore.java` (147 سطراً) — تخزين محلي لحالة وكيل الذكاء (6.0): صلاحيات كل مزوّد، سجل النشاط، الروتينات المجدولة، قوالب
+  - الدوال: prefs:18، setPermission:29، appendActivity:47، markBatchUndone:53، clearActivityLog:59، saveRoutines:73، setPendingRoutineActions:78، pendingRoutineActions:86، pendingRoutineProvider:90، clearPendingRoutineActions:94، saveUserTemplates:112، saveUserFilters:124، saveIconStyles:140
+- `AiAttachmentStore.java` (276 سطراً) — قراءة مرفق ذكاء من منتقي النظام أو ملف كاميرا (0.6.38): صورة تُصغَّر وتُضغط JPEG base64، PDF
+  - الدوال: importUri:34، importCameraFile:77، displayName:99، decodeScaled:127، decodeScaledFile:151، sampleSize:165، scaleToLimit:173، applyExif:188، encodeJpeg:214، renderPdf:220، readText:253
+- `AiClient.java` (995 سطراً) — عميل طلبات الذكاء الاصطناعي (HttpURLConnection، خيط خلفي، مهلات معقولة). المفتاح يُرسل في ترويسة
+  - الدوال: tr:111، f:115، builtInTarget:119، customTarget:134، sendAsync:165، sendCustomAsync:212، sendChatAsync:257، sendChatCustomAsync:279، startChat:303، testCustomAsync:336، testCustom:363، fetchModelsAsync:419، fetchModels:472، runChat:514، checkKeyAndNetwork:589، checkNetwork:615، openConnection:626، writeBody:652، sendPlain:660، sendStreaming:719، timeoutError:815، hostError:829، connectError:844، cleartextError:864
+- `AiImageGenerator.java` (188 سطراً) — توليد صورة حقيقية عبر مزوّد المستخدم (0.6.39): Gemini بنموذج صور (inlineData) وOpenAI بنقطة
+  - الدوال: generate:25، gemini:45، bitmapFromGemini:71، findInlineData:78، openAi:100، findB64Json:117، parseJson:135، decodeBase64:144، post:153
+- `AssistantDialogs.java` (445 سطراً) — حوارات وكيل الذكاء: معاينة الإجراءات، الصلاحيات، سجل النشاط، الروتينات، والمهام المقترحة (نُقلت
+  - الدوال: shownRecurrences:395
+
+## بيانات ومزامنة ونسخ
+
+- `AppPrefs.java` (958 سطراً) — 
+  - الدوال: get:18، isDark:23، setDark:27، syncUri:31، setSyncUri:35، clearSync:39، lastSyncAt:80، lastSyncStatus:84، setSyncResult:92، aiProvider:107، setAiProvider:111، migrateLegacyAiModels:120، aiModel:136، setAiModel:144، aiAttachTasks:152، setAiAttachTasks:156، setPomodoroSettings:178، focusSound:202، setFocusSound:206، focusVibrate:210، setFocusVibrate:214، strictMode:222، setStrictMode:230، lockOnApp:246
+- `BackupManager.java` (967 سطراً) — نسخة احتياطية محلية (SAF): مهام كاملة بحقول 4.0 + محادثة مساعدي + إعدادات غير حساسة فقط.
+  - الدوال: tr:42، tf:46، defaultFileName:123، sanitizeSettings:133، asBool:185، asInt:196، clampInt:208، clamp:217، buildBackupJson:222، buildBackupJson:227، taskToJson:313، parseBackup:365، parseBackup:369، overlayCompletedAt:408، containsSecretKeys:428، collectSettings:445، applySettings:472، healthCheck:534، exportJson:560، applyImport:580، launchExport:646، launchImport:662، exportToUriAsync:681، readAndPreviewAsync:720
+- `ClockStore.java` (155 سطراً) — حفظ ألوان وقوالب ساعة التركيز محلياً (6.9-beta): بروفيل لون مستقل لكل شكل في AppPrefs بمفتاح
+  - الدوال: hasSavedColors:73، saveTemplates:99، saveGeneratedTemplates:126، generatedAppliedName:134، setGeneratedAppliedName:139
+- `CustomLanguageStore.java` (169 سطراً) — تخزين حزم اللغات المضافة محلياً فقط: ملف JSON لكل حزمة في getNoBackupFilesDir (خارج النسخ
+  - الدوال: fileFor:35، ensureLoadedForMode:45، allLoaded:84، delete:146، readAll:152
+- `CustomSoundStore.java` (399 سطراً) — حفظ صوت حركة الثواني وصوت الإشعار المخصصين (0.6.33): ملف واحد لكل خانة في filesDir/custom_sounds
+  - الدوال: prefs:31، key:35، customDir:41، customFile:45، hasCustom:50، customName:57، customDurationMs:62، customBytes:66، importCustom:76، importCustomBytes:150، selectCustom:201، useDefault:214، deleteCustom:226، tickEnabled:243، setTickEnabled:247، tickVolume:253، setTickVolume:258، tickOverrideSilent:267، setTickOverrideSilent:272، tickCustomSelected:277، setTickCustomSelected:281، tickUsesCustom:286، probeDurationMs:297، queryDeclaredSize:340
+- `ExternalSyncJobService.java` (59 سطراً) — خدمة المزامنة الخارجية الدورية (6.12-beta): JobScheduler كل ~6 ساعات بمرونة ساعة وشرط شبكة،
+  - الدوال: onStartJob:28، onStopJob:54
+- `ExternalSyncManager.java` (1411 سطراً) — 
+  - الدوال: lang:58، tr:62، tf:66، prefs:85، key:89، clientId:95، setClientId:100، isConfigured:107، isConnected:112، direction:117، setDirection:121، periodicEnabled:125، setPeriodicEnabled:129، lastSyncAt:134، lastStatus:138، isSyncing:143، statusTextAr:150، directionLabelAr:186، directionLabel:190، signingCertBytes:210، readSigningCertBytes:217، sha1Fingerprint:242، signatureHashBase64:259، redirectUri:270
+- `FocusStore.java` (806 سطراً) — حالة جلسة التركيز (بومودورو أو مؤقّت حر) محفوظة في التفضيلات بالطوابع الزمنية، فتبقى صحيحة عند
+  - الدوال: prefs:40، migrateIfNeeded:45، hasSession:66، taskUuid:71، taskTitle:76، taskTitleDisplay:82، mode:87، currentPhase:92، completedRounds:97، plannedSeconds:101، isRunning:105، isStarted:109، isFinishedPending:113، pendingKind:117، lastCreditedMinutes:121، isWorkPhaseRunning:126، remainingMillis:132، elapsedSeconds:142، strictLocked:148، editLocked:164، editLockRemainingMillis:169، lockOnAppActive:178، phaseId:189، endAtMillis:194
+- `ReminderTimingStore.java` (225 سطراً) — حفظ محلي لإعدادات توقيت التذكير (0.6.25) وحالة سلسلة التكرار/ التأجيل لكل مهمة. ملف
+  - الدوال: prefs:49، defaultAdvanceMinutes:56، setDefaultAdvanceMinutes:61، repeatIntervalMinutes:69، setRepeatIntervalMinutes:74، repeatMaxCount:81، setRepeatMaxCount:86، quietEnabled:93، setQuietEnabled:97، quietStartMinute:101، quietEndMinute:107، setQuietStartMinute:113، setQuietEndMinute:123، quietMode:133، setQuietMode:140، key:153، loadState:158، saveState:172، clearState:184، statesByUuid:201، stateUuids:214
+- `SecureKeyStore.java` (114 سطراً) — تخزين مفاتيح API ورموز OAuth مشفرة محلياً بـ Android Keystore (AES-256-GCM، واسم المزوّد بيانات
+  - الدوال: prefs:31، hasKey:35، maskedKey:41، saveKey:45، getKey:63، aad:87، deleteKey:92، secretKey:96
+- `SyncJobService.java` (73 سطراً) — خدمة المزامنة الدورية (5.0): JobScheduler كل ~6 ساعات بمرونة ساعة، تُجدول من
+  - الدوال: onStartJob:33، onStopJob:67
+- `SyncJson.java` (1133 سطراً) — صيغة مزامنة «مهامي» (JSON) ومنطق الدمج — كود Java خالص بلا اعتماد على أندرويد حتى يمكن اختباره
+  - الدوال: exportJson:28، exportJson:33، exportJson:42، exportJson:53، exportJson:67، extractJson:208، tr:220، f:224، parseTasks:228، parseTasks:232، mergeAssistantPingAt:421، capChatCancelled:429، mergeChatCancelled:445، parseSync:453، parseSync:457، jsonValue:523، mergeChat:554، capChat:586، subtasksToJson:634، clamp:656، isValidDate:660، parseBool:667، parseNumber:674، parseTime:687
+- `SyncManager.java` (1451 سطراً) — مزامنة مهام «مهامي» عبر ملف JSON واحد يختاره المستخدم في Google Drive (Storage Access Framework).
+  - الدوال: lang:87، tr:91، tf:95، reasonLabel:100، app:108، isLinked:114، linkedFileName:120، fileNameForUri:128، markDirty:156، scheduleDebounced:178، syncOnForeground:188، syncOnForeground:192، flushPendingSync:209، syncNowAsync:217، syncNowAsync:221، syncManualAsync:229، syncManualAsync:238، checkDivergenceAsync:261، testSyncFileAsync:309، onLinked:340، syncBlocking:352، requestSync:378، requestSync:382، scheduleRetry:444
+- `TaskDb.java` (1475 سطراً) — سياق التطبيق لقراءة حالة تنبيهات «اليوم» المحلية (غفوة/تكرار/افتراضي مبكر) عند الاستعلام
+  - الدوال: onConfigure:38، onCreate:45، createChat:76، createFocusSessions:94، onUpgrade:108، createV5:205، values:232، insert:261، update:270، delete:277، purgeTrash:288، setDone:300، setDoneByUuid:308، addFocusMinutes:317، fromCursor:327، optLong:358، optString:363، getById:370، getByUuid:386، getAllForSync:397، repairMissingIdentity:412، upsertFromSync:449، loadTodayAlerts:480، annotateToday:510
+- `UiPrefs.java` (468 سطراً) — 6.6-beta: لون التمييز يُحفظ لكل وضع ليلي/نهاري على حدة (accent_dark/accent_light)؛ قبل أول
+  - الدوال: prefs:14، accent:19، setAccent:23، accent:32، setAccent:39، accentNames:47، accentColor:56، fontScale:78، setFontScale:82، speechLanguage:101، setSpeechLanguage:105، normalizeSpeechLanguage:114، speechTagForUiLanguage:134، resolveSpeechTag:150، morningEnabled:157، setMorningEnabled:161، morningHour:165، morningMinute:169، setMorningTime:173، eveningEnabled:177، setEveningEnabled:181، eveningHour:185، eveningMinute:189، setEveningTime:193
+
+## بقية الملفات
+
+- `AmbientEngine.java` (1803 سطراً)
+- `AttachmentProvider.java` (139 سطراً)
+- `AttachmentThumbs.java` (210 سطراً)
+- `AttachmentViewer.java` (447 سطراً)
+- `BootReceiver.java` (40 سطراً)
+- `CategoryIconPicker.java` (283 سطراً)
+- `CategoryIconView.java` (349 سطراً)
+- `ChatFormat.java` (176 سطراً)
+- `ChatMessage.java` (31 سطراً)
+- `ColorPickerDialog.java` (758 سطراً)
+- `ColorPickerView.java` (408 سطراً)
+- `CrashLog.java` (116 سطراً)
+- `CustomProviders.java` (710 سطراً)
+- `DailyReview.java` (245 سطراً)
+- `DeviceCalendar.java` (262 سطراً)
+- `FocusAccessibilityService.java` (247 سطراً)
+- `FocusAlarmReceiver.java` (130 سطراً)
+- `FocusSoundService.java` (458 سطراً)
+- `I18n.java` (26344 سطراً)
+- `LanguagePackProvider.java` (100 سطراً)
+- `LocationReminder.java` (126 سطراً)
+- `LockOnApp.java` (126 سطراً)
+- `MainSections.java` (305 سطراً)
+- `MainTaskFormat.java` (202 سطراً)
+- `MarkdownLite.java` (811 سطراً)
+- `MissedReminders.java` (324 سطراً)
+- `ProceduralBackground.java` (981 سطراً)
+- `QuickAddParser.java` (916 سطراً)
+- `RelativeTime.java` (140 سطراً)
+- `ReminderAlert.java` (492 سطراً)
+- `ReminderReceiver.java` (741 سطراً)
+- `ReminderScheduler.java` (532 سطراً)
+- `SmartFilters.java` (565 سطراً)
+- `Task.java` (142 سطراً)
+- `TaskActions.java` (93 سطراً)
+- `TaskBridgeManager.java` (520 سطراً)
+- `TasksWidgetProvider.java` (272 سطراً)
+- `TickSoundService.java` (490 سطراً)
+- `TimerClockView.java` (2394 سطراً)
+- `V6Json.java` (334 سطراً)
+- `VoiceBarView.java` (1551 سطراً)
+- `VoiceRecognizer.java` (1696 سطراً)
+- `WidgetActionReceiver.java` (51 سطراً)

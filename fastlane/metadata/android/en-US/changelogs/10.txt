@@ -1,0 +1,1 @@
+Sync reliability: sync-file identity with fingerprint and copyable report, assistant reachability test, warning on stale/different files, faster assistant message sending with honest wait status, and optional exact-time reminders.

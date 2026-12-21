@@ -1,0 +1,1 @@
+AI in Settings opens the provider page directly, blocking lives in Focus only, each external integration has its own page, and category icons are thinner in clear squares.

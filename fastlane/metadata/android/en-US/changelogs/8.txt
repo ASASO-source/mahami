@@ -1,0 +1,1 @@
+Version 6.0: AI agent that edits your tasks from chat with permissions, activity log, undo and scheduled routines; generic "My Assistant" naming; Kanban, trash, templates and smart filters.

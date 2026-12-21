@@ -1,0 +1,1 @@
+6.11-beta: fix clock customization options always showing scrollable under the pinned preview, stop the preview-phase label being clipped at the edge, with all style, geometry, color, template and reset sections unchanged.

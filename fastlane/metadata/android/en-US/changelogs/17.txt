@@ -1,0 +1,1 @@
+6.9-beta: 13 large focus-clock shapes, full manual geometry and digit customization, per-shape per-layer RGB colors with gradients and glow, and saved clock templates with JSON import/export.

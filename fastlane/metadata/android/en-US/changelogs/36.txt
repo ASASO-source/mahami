@@ -1,0 +1,1 @@
+A side drawer with Today, Inbox, Projects, Calendar, Smart filters, Trash, sync status and Settings with task counters, plus a lighter Tasks header with menu, title and collapsible search — no function removed.

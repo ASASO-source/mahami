@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  اختصارات الضغط المطوّل على أيقونة التطبيق.
+  ملحوظة: قيم <extra> في الاختصارات نصية دائماً، لذا يقرأ MainActivity
+  الـ extras كنص "true" أو كقيمة منطقية.
+  واجهة الدمج (5.0): اختصار الصوت يفتح MainActivity بـ
+    voice_add = "true"  (و quick_add = "true" احتياطاً)
+  على MainActivity.handleIntent قراءة voice_add واستدعاء startVoiceInput؛
+  حتى يتم ذلك يفتح الاختصار الإضافة السريعة مركّزة.
+  تسميات اختصار الصوت: aapt2 يرفض النص الحرفي هنا (يلزم @string) و
+  strings.xml ليست ضمن ملكية هذا الجزء، لذا تُستخدم مؤقتاً تسمية
+  الإضافة السريعة الطويلة حتى يبقى المشروع قابلاً للترجمة. عند الدمج
+  أضف إلى res/values/strings.xml واستبدل المرجعين في اختصار voice_add:
+    shortcut_voice_add      = إضافة صوتية
+    shortcut_voice_add_long = إضافة مهمة بصوتك
+-->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_add"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_quick_add"
+        android:shortcutLongLabel="@string/shortcut_quick_add_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.asaso.mahami"
+            android:targetClass="io.github.asaso.mahami.MainActivity">
+            <extra
+                android:name="quick_add"
+                android:value="true" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="voice_add"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_voice_add"
+        android:shortcutLongLabel="@string/shortcut_voice_add_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.asaso.mahami"
+            android:targetClass="io.github.asaso.mahami.MainActivity">
+            <extra
+                android:name="voice_add"
+                android:value="true" />
+            <extra
+                android:name="quick_add"
+                android:value="true" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="focus"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_focus"
+        android:shortcutLongLabel="@string/shortcut_focus_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.asaso.mahami"
+            android:targetClass="io.github.asaso.mahami.FocusActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>

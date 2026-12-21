@@ -1,0 +1,1 @@
+Strict today filter and app text color.

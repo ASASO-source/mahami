@@ -1,0 +1,1 @@
+6.12-beta: Google Tasks & Microsoft To Do sync via OAuth with your own client ID, JSON/CSV/Markdown bridge with preview and undo, voice input in assistant/quick-add/search, swipe navigation between main sections, and scroll-stability fixes in Settings and across the app.

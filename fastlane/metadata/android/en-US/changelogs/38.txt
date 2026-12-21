@@ -1,0 +1,1 @@
+Drawer fixed: a pinned bottom section with Settings, Sync, dark/light mode and language switching, with no huge gap. Search is now in Tasks only, inside its top bar.

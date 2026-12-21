@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مهامي</string>
+    <string name="accessibility_description">يحظر التطبيقات التي تختارها أثناء مرحلة تركيز جارية فقط، بعرض شاشة تركيز فوقها. يراقب اسم حزمة التطبيق في المقدمة فقط ولا يقرأ محتوى الشاشة.</string>
+    <string name="shortcut_quick_add">إضافة سريعة</string>
+    <string name="shortcut_quick_add_long">إضافة مهمة سريعة</string>
+    <string name="shortcut_voice_add">إضافة صوتية</string>
+    <string name="shortcut_voice_add_long">إضافة مهمة بصوتك</string>
+    <string name="shortcut_focus">تركيز</string>
+    <string name="shortcut_focus_long">بدء جلسة تركيز</string>
+    <string name="widget_description">يعرض مهام اليوم مع زر إكمال لكل مهمة وأزرار إضافة صوتية وتركيز</string>
+    <string name="widget_complete_task">إكمال المهمة</string>
+</resources>

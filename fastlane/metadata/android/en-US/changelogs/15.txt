@@ -1,0 +1,1 @@
+6.7-beta: real freely-licensed backgrounds, ambient sounds and timer tones replacing generated ones, plus visual rework of themes, shapes, viewer and timer. No functional changes.

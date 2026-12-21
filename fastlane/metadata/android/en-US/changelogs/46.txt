@@ -1,0 +1,1 @@
+Agent action broker with fixed schema, destructive confirmations and quick undo, generated language packs, generated custom backgrounds/sounds, and isolated generated clock templates with instant revert.

@@ -1,0 +1,1 @@
+Major fixes: unified window insets for all screens and dialogs (status/nav bars, cutout, keyboard), safe Markdown rendering in chat, unified relative-time wording, Kanban duplicate detection with approved merge and undo, sync integrity, notification title hiding, and accessibility-service diagnostics.

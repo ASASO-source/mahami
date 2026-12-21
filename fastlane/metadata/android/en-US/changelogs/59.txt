@@ -1,0 +1,1 @@
+Unknown timer scenes convert instead of rejecting, with a full frame.

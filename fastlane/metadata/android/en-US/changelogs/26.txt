@@ -1,0 +1,1 @@
+0.6.17: fix speech-recognition network errors after first use with a clean per-session lifecycle and automatic retry; smooth bottom-navigation indicator animation across the four main sections, with the bar hidden in Settings and sub-screens.

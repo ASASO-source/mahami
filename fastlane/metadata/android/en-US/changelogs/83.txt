@@ -1,0 +1,1 @@
+Separate outlines for text, digits, shapes.

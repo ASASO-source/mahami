@@ -1,0 +1,1 @@
+Settings, focus and permission explanations are now compact with an ⓘ popup for the full text; fixed sound-picker check-badge and grid clipping and unified its thumbnails.

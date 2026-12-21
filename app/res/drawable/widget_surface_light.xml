@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- سطح ودجت نهاري 6.7: زوايا بطاقة وحدّ من لوحة النهاري النظيف -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="20dp" />
+    <solid android:color="#FFFFFF" />
+    <stroke android:width="1dp" android:color="#C9D4E3" />
+</shape>

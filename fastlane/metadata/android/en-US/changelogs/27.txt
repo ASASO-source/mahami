@@ -1,0 +1,1 @@
+0.6.18: manual microphone that does not stop on short or long silence; pause and carry on and your speech joins the same text, ending only with stop, accept, or delete, with a safety limit after about two minutes of complete silence and a warning beforehand.

@@ -1,0 +1,1 @@
+First beta: fixed display overlap with system bars, unclipped Kanban, and a new Appearance & Screen settings section with one-tap Fix Display, safe mode and live preview.

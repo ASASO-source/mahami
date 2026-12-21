@@ -1,0 +1,1 @@
+Fully procedural customization: code-drawn backgrounds, new themes and task view modes, an optional custom background image that stays on your device only, and generated ambient sounds and tones with layer mixing — zero external image/audio files and no new data collection.

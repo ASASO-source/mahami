@@ -1,0 +1,1 @@
+Two-pane layout for tablets and wide screens.

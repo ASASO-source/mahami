@@ -1,0 +1,1 @@
+6.10-beta: standalone clock customization page with a pinned live preview, touch visual color picker per layer, and a root fix for scroll jumps and button reshuffling while editing.

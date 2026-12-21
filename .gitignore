@@ -1,0 +1,42 @@
+# بناء ومخرجات
+build/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+out/
+
+# توقيع ومفاتيح — لا تدخل المستودع أبداً
+signing/
+*.keystore
+*.jks
+*.key
+*.pem
+key.properties
+local.properties
+
+# مزامنة وبيانات شخصية
+sync/
+mahami-tasks.json
+*-tasks.json
+*.backup.json
+
+# سلسلة أدوات محلية
+toolchain/
+
+# أسرار وبيئة
+.env
+.env.*
+*.env
+credentials*
+*secret*
+*token*
+
+# محررات ونظام
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*~

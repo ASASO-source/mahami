@@ -1,0 +1,1 @@
+Themes now restyle every visual element.

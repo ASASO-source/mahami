@@ -1,0 +1,1 @@
+0.6.21: the Android system-button area below the app now matches the bottom menu bar color in all four sections, every theme and background, light and dark, with no separate colored strip; and the screen transition chosen in Settings now applies when tapping every one of the four bottom buttons, in every direction, just as with swiping.

@@ -1,0 +1,1 @@
+Organized grouped-card settings with a dedicated page per section, fixed live previews where needed and a separate external-integrations card; Organize gains collapsible section cards and a four-card Eisenhower tab derived from priority and due date.

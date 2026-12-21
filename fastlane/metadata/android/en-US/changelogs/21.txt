@@ -1,0 +1,1 @@
+6.13-beta: strict-mode edit lock during focus sessions, security hardening (encryption, secret redaction, stronger PIN), database migration and backup-restore tests, publishing prep and reproducible build. Personal package unchanged.

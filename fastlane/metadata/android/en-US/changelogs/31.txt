@@ -1,0 +1,1 @@
+Fix Focus page transitions to and from the other sections, by tap and swipe.

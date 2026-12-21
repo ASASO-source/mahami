@@ -1,0 +1,1 @@
+Lock-on-app inside strict mode: screen pinning plus instant return until the work phase ends, with a documented emergency exit. Exportable JSON language packs you can edit externally and import as a new language, with validation and preview.

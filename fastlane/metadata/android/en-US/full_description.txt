@@ -1,0 +1,29 @@
+Mahami is a lightweight, open-source (Apache-2.0), Arabic-first task and focus app that works fully offline with no account.
+
+Tasks:
+• Reminders and recurring tasks (daily, weekly, monthly, every N days)
+• Subtasks, categories, tags, priorities, sorting, drag-to-reorder and undo
+• Smart quick-add that understands Arabic dates and times, plus voice input with no recording permission
+• Share text, links or images from any app to create a task
+• Habits, projects, attachments, morning plan and evening review
+• Interactive home-screen widget, monthly calendar, Kanban, templates and smart filters
+
+Focus:
+• Pomodoro timer linked to your tasks, with fully customizable clock shapes
+• Real backgrounds, ambient sounds and tones under documented free licenses, with a sound mixer and mix recipes
+• Optional blocking of apps you choose during focus (package name only, no screen reading)
+• Clear productivity statistics
+
+Privacy and sync:
+• No accounts, no analytics, no ads, no tracking, no developer servers
+• PIN or biometric app lock, with task titles hidden while locked
+• Optional sync through a single file in your own Google Drive that you pick yourself, with backups
+• Optional Google Tasks and Microsoft To Do sync via OAuth with a client ID from your own project, plus a JSON/CSV/Markdown import/export bridge with preview and undo
+
+Fully optional AI assistant:
+• With your own API keys (Meta, Gemini, ChatGPT, or any OpenAI-compatible provider), stored encrypted on your device only
+• Suggested actions with preview and undo before anything changes; the app works fully with no provider at all
+
+Interface in six languages: Arabic, English, Français, Español, Türkçe and Urdu, with automatic RTL/LTR direction, multiple themes including high contrast, and the Noto Kufi Arabic font.
+
+Assets and licenses: backgrounds, sounds and tones are real CC0/public-domain resources documented individually in ASSETS.md in the repository; the font is SIL OFL 1.1; the code is Apache-2.0.

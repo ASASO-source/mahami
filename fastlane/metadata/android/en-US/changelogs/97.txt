@@ -1,0 +1,1 @@
+All Today counters unified; widget counts remaining only.

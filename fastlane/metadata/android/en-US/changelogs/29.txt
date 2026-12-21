@@ -1,0 +1,1 @@
+0.6.20: microphone speech now continues after a pause instead of restarting the text from zero, and Settings gains Screen transitions with slide, fade, gentle zoom, slide-and-fade, no-motion and 3D cube styles, speeds, and an instant preview.

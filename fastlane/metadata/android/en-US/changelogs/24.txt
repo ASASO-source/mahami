@@ -1,0 +1,1 @@
+0.6.15: in-app voice bar with live waveform, partial text and timer instead of a pop-up recognition page, in assistant, quick add and search; microphone permission only on first use.

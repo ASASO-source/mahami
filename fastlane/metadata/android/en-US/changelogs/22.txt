@@ -1,0 +1,1 @@
+0.6.13: complete translation of all app text into six languages, automatic phone-language following with manual choice preserved, and new experimental versioning reflecting that the app is still unfinished.

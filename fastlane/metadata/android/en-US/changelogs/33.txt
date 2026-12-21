@@ -1,0 +1,1 @@
+Language selection fix: every language tap now saves synchronously, confirms in the chosen language, and refreshes Settings and all screens on return, including custom packs re-imported with edits.

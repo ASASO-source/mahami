@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ودجت 5.0 تفاعلي أكبر: افتراضياً 4×3 خلايا يعرض حتى 5 مهام اليوم مع
+     زر إكمال لكل مهمة، وقابل للتصغير حتى 180×110dp (تظهر مهام أقل)
+     والتكبير أفقياً وعمودياً. تحديث دوري كل 30 دقيقة (الحد الأدنى
+     للنظام) + تحديث فوري عبر TasksWidgetProvider.refreshAll بعد أي
+     تغيير محلي أو إكمال من الودجت، وتحديث عند تغيير الحجم. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="180dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="110dp"
+    android:maxResizeWidth="560dp"
+    android:maxResizeHeight="560dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_tasks"
+    android:previewImage="@mipmap/ic_launcher"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:description="@string/widget_description" />

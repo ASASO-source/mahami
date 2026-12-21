@@ -1,0 +1,1 @@
+Removed the sync-file assistant provider (Drive delays made replies unreliable); chat now uses API providers only, task sync unchanged. New interface languages: Français, Español, Türkçe and Urdu, plus Arabic and English.
